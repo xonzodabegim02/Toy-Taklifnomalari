@@ -1,0 +1,777 @@
+<!DOCTYPE html>
+<html lang="uz" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VELORA INVITE — Premium Wedding &amp; Invitation Studio 2026–2027</title>
+
+  <!-- Google Fonts: Cormorant Garamond, Great Vibes, Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Great+Vibes&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <!-- Ambient Floral & Silk Texture Layer -->
+  <div class="ambient-bg" aria-hidden="true"></div>
+
+  <!-- Preloader -->
+  <div id="preloader" class="preloader">
+    <div class="preloader-inner">
+      <span class="brand-script">Velora Invite</span>
+      <div class="loader-line"></div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <!-- ================= NAVBAR ================= -->
+  <header id="navbar" class="navbar">
+    <div class="nav-container">
+      <a href="#home" class="logo">
+        <span class="logo-main">VELORA</span>
+        <span class="logo-sub">INVITE</span>
+      </a>
+
+      <nav id="navLinks" class="nav-links" aria-label="Asosiy menyu">
+        <a href="#home" data-i18n="nav_home">Bosh sahifa</a>
+        <a href="#catalog" data-filter-link="all" data-i18n="nav_all">Taklifnomalar</a>
+        <a href="#catalog" data-filter-link="online" data-i18n="nav_online">Online</a>
+        <a href="#catalog" data-filter-link="paper" data-i18n="nav_paper">Qog‘oz</a>
+        <a href="#catalog" data-filter-link="telegram" data-i18n="nav_telegram">Telegram</a>
+        <a href="#catalog" data-filter-link="instagram" data-i18n="nav_instagram">Instagram</a>
+        <a href="#studio" class="nav-highlight" data-i18n="nav_create">Taklifnoma yaratish</a>
+        <a href="#about" data-i18n="nav_about">Biz haqimizda</a>
+        <a href="#contact" data-i18n="nav_contact">Aloqa</a>
+      </nav>
+
+      <div class="nav-actions">
+        <!-- Language Switcher (UZ / RU / EN) -->
+        <div class="lang-switcher" role="group" aria-label="Til tanlash">
+          <button type="button" class="lang-btn active" data-lang="uz">UZ</button>
+          <button type="button" class="lang-btn" data-lang="ru">RU</button>
+          <button type="button" class="lang-btn" data-lang="en">EN</button>
+        </div>
+
+        <!-- Dark / Light Mode Toggle -->
+        <button type="button" id="themeToggle" class="icon-btn" title="Tun / Kun rejimi" aria-label="Tun / Kun rejimi">
+          <i id="themeIcon" class="fa-solid fa-moon"></i>
+        </button>
+
+        <!-- My Orders -->
+        <button type="button" id="openOrdersBtn" class="icon-btn" title="Buyurtmalarim" aria-label="Buyurtmalarim">
+          <i class="fa-solid fa-box-open"></i>
+          <span id="ordersCount" class="badge">0</span>
+        </button>
+
+        <!-- Favorites -->
+        <button type="button" id="openFavBtn" class="icon-btn" title="Sevimlilar" aria-label="Sevimlilar">
+          <i class="fa-regular fa-heart"></i>
+          <span id="favCount" class="badge">0</span>
+        </button>
+
+        <!-- Shopping Bag -->
+        <button type="button" id="openCartBtn" class="icon-btn" title="Savatcha" aria-label="Savatcha">
+          <i class="fa-solid fa-bag-shopping"></i>
+          <span id="cartCount" class="badge">0</span>
+        </button>
+
+        <!-- Mobile Hamburger -->
+        <button type="button" id="hamburgerBtn" class="hamburger" aria-label="Menyuni ochish">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ================= HERO SECTION ================= -->
+  <section id="home" class="hero">
+    <div id="heroSlider" class="hero-slider">
+      <div class="hero-slide active" style="background-image: url('https://images.unsplash.com/photo-1607190074257-dd4b7af0309f?auto=format&fit=crop&w=1920&q=85');">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+          <span class="hero-tagline">VELORA INVITE • 2026–2027 STUDIO</span>
+          <h1 class="hero-title" data-i18n="hero_title">Har bir go‘zal hikoya bir taklifnomadan boshlanadi...</h1>
+          <p class="hero-subtitle" data-i18n="hero_subtitle">Eng unutilmas kuningiz uchun eng betakror taklifnomalar. Your special moments deserve a beautiful invitation.</p>
+          <div class="hero-cta">
+            <a href="#catalog" class="btn btn-primary" data-i18n="btn_view_collection">Kolleksiyani ko‘rish</a>
+            <a href="#studio" class="btn btn-glass" data-i18n="btn_create_own">O‘z taklifnomangizni yarating</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-slide" style="background-image: url('https://images.unsplash.com/photo-1520854221256-17451cc331bf?auto=format&fit=crop&w=1920&q=85');">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+          <span class="hero-tagline">ACRYLIC &amp; GOLDEN WAX SEALS</span>
+          <h2 class="hero-title" data-i18n="hero_title_2">Shaffof akril va oltin muhrli hashamat...</h2>
+          <p class="hero-subtitle" data-i18n="hero_subtitle">Eng unutilmas kuningiz uchun eng betakror taklifnomalar. Your special moments deserve a beautiful invitation.</p>
+          <div class="hero-cta">
+            <a href="#catalog" class="btn btn-primary" data-i18n="btn_view_collection">Kolleksiyani ko‘rish</a>
+            <a href="#studio" class="btn btn-glass" data-i18n="btn_create_own">O‘z taklifnomangizni yarating</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-slide" style="background-image: url('https://images.unsplash.com/photo-1523438885200-e635ba2c371e?auto=format&fit=crop&w=1920&q=85');">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+          <span class="hero-tagline">SILK ENVELOPES &amp; WHITE FLORALS</span>
+          <h2 class="hero-title" data-i18n="hero_title_3">Ipak konvertlar va oq gullar uyg‘unligi...</h2>
+          <p class="hero-subtitle" data-i18n="hero_subtitle">Eng unutilmas kuningiz uchun eng betakror taklifnomalar. Your special moments deserve a beautiful invitation.</p>
+          <div class="hero-cta">
+            <a href="#catalog" class="btn btn-primary" data-i18n="btn_view_collection">Kolleksiyani ko‘rish</a>
+            <a href="#studio" class="btn btn-glass" data-i18n="btn_create_own">O‘z taklifnomangizni yarating</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <button type="button" id="heroPrev" class="hero-arrow prev" aria-label="Oldingi rasm">
+      <i class="fa-solid fa-chevron-left"></i>
+    </button>
+    <button type="button" id="heroNext" class="hero-arrow next" aria-label="Keyingi rasm">
+      <i class="fa-solid fa-chevron-right"></i>
+    </button>
+    <div id="heroDots" class="hero-dots"></div>
+  </section>
+
+  <!-- ================= CURATED COLLECTIONS CAROUSEL ================= -->
+  <section id="collections" class="showcase-section reveal">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-script">Curated Editions</span>
+        <h2 class="section-title" data-i18n="showcase_title">Eksklyuziv To‘plamlar (2026–2027)</h2>
+
+        <div class="showcase-tabs" role="tablist">
+          <button type="button" class="tab-pill active" data-collection="new2027">2027 New Collection</button>
+          <button type="button" class="tab-pill" data-collection="bestseller">Best Sellers</button>
+          <button type="button" class="tab-pill" data-collection="luxury">Luxury Collection</button>
+          <button type="button" class="tab-pill" data-collection="online">Online Invitations</button>
+          <button type="button" class="tab-pill" data-collection="telegram">Telegram Collection</button>
+          <button type="button" class="tab-pill" data-collection="instagram">Instagram Collection</button>
+          <button type="button" class="tab-pill" data-collection="exclusive">Exclusive Designs</button>
+        </div>
+      </div>
+
+      <div class="carousel-wrapper">
+        <button type="button" id="showcasePrev" class="carousel-btn" aria-label="Chapga surish">
+          <i class="fa-solid fa-chevron-left"></i>
+        </button>
+        <div id="showcaseTrack" class="showcase-track"></div>
+        <button type="button" id="showcaseNext" class="carousel-btn" aria-label="O‘ngga surish">
+          <i class="fa-solid fa-chevron-right"></i>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 30 PRODUCTS CATALOG ================= -->
+  <section id="catalog" class="catalog-section reveal">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-script">Bespoke Atelier</span>
+        <h2 class="section-title" data-i18n="catalog_title">30 ta Betakror Taklifnoma Kolleksiyasi</h2>
+        <p class="section-desc" data-i18n="catalog_desc">Har bir taklifnoma qo‘l mehnati, nafis dizayn va yuqori sifatli materiallar asosida yaratilgan.</p>
+      </div>
+
+      <!-- Search, Category, Quality Tier & Sort Bar -->
+      <div class="catalog-controls glass-card">
+        <div class="search-box">
+          <i class="fa-solid fa-magnifying-glass"></i>
+          <input type="text" id="searchInput" data-i18n-placeholder="search_placeholder" placeholder="Taklifnoma nomini qidiring..." />
+        </div>
+
+        <div class="filter-group">
+          <select id="categoryFilter" aria-label="Kategoriya filtri">
+            <option value="all" data-i18n="cat_all">Barcha kategoriyalar (30)</option>
+            <option value="paper" data-i18n="cat_paper">A. Qog‘oz taklifnomalar (10)</option>
+            <option value="online" data-i18n="cat_online">B. Online taklifnomalar (8)</option>
+            <option value="telegram" data-i18n="cat_telegram">C. Telegram taklifnomalar (4)</option>
+            <option value="instagram" data-i18n="cat_instagram">D. Instagram taklifnomalar (4)</option>
+            <option value="special" data-i18n="cat_special">E. Maxsus taklifnomalar (4)</option>
+          </select>
+
+          <select id="tierFilter" aria-label="Sifat darajasi">
+            <option value="all" data-i18n="tier_all">Barcha darajalar</option>
+            <option value="STANDARD">STANDARD (25 000 – 45 000)</option>
+            <option value="ELEGANT">ELEGANT (50 000 – 90 000)</option>
+            <option value="PREMIUM">PREMIUM (100 000 – 180 000)</option>
+            <option value="LUXURY">LUXURY (200 000 – 350 000)</option>
+            <option value="EXCLUSIVE">EXCLUSIVE (400 000 – 700 000)</option>
+          </select>
+
+          <select id="sortSelect" aria-label="Saralash">
+            <option value="popular" data-i18n="sort_popular">Mashhurlik bo‘yicha</option>
+            <option value="price-asc" data-i18n="sort_price_asc">Narx: Arzondan qimmatga</option>
+            <option value="price-desc" data-i18n="sort_price_desc">Narx: Qimmatdan arzonga</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- 30 Products Grid -->
+      <div id="productsGrid" class="products-grid"></div>
+    </div>
+  </section>
+
+  <!-- ================= CREATE YOUR OWN INVITATION STUDIO ================= -->
+  <section id="studio" class="studio-section reveal">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-script">Interactive Design Studio</span>
+        <h2 class="section-title" data-i18n="studio_title">O‘Z TAKLIFNOMANGIZNI YARATING</h2>
+        <p class="section-desc" data-i18n="studio_desc">Real vaqt rejimida o‘zingizning orzuingizdagi taklifnomani loyihalang, yuklab oling yoki buyurtma bering.</p>
+      </div>
+
+      <div class="studio-workspace">
+        <!-- Left: Controls -->
+        <div class="studio-controls glass-card">
+          <div class="studio-tabs">
+            <button type="button" class="s-tab active" data-stab="panelInfo" data-i18n="st_tab_info">1. Ma'lumotlar</button>
+            <button type="button" class="s-tab" data-stab="panelTpl" data-i18n="st_tab_tpl">2. 15 Shablon</button>
+            <button type="button" class="s-tab" data-stab="panelStyle" data-i18n="st_tab_style">3. Dizayn &amp; Format</button>
+          </div>
+
+          <!-- Panel 1: Event Details -->
+          <div id="panelInfo" class="s-panel active">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="invBride" data-i18n="lbl_bride">Kelin ismi</label>
+                <input type="text" id="invBride" value="MADINA" />
+              </div>
+              <div class="form-group">
+                <label for="invGroom" data-i18n="lbl_groom">Kuyov ismi</label>
+                <input type="text" id="invGroom" value="JAVOHIR" />
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="invDate" data-i18n="lbl_date">To‘y sanasi</label>
+                <input type="date" id="invDate" value="2027-06-20" />
+              </div>
+              <div class="form-group">
+                <label for="invTime" data-i18n="lbl_time">Boshlanish vaqti</label>
+                <input type="text" id="invTime" value="18:00" />
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="invVenue" data-i18n="lbl_venue">Restoran nomi</label>
+                <input type="text" id="invVenue" value="Zarafshon Wedding Palace" />
+              </div>
+              <div class="form-group">
+                <label for="invAddress" data-i18n="lbl_address">To‘y manzili</label>
+                <input type="text" id="invAddress" value="Toshkent sh., Markaziy ko‘cha, 12" />
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="invParents" data-i18n="lbl_parents">Ota-onalar ismlari</label>
+                <input type="text" id="invParents" placeholder="Karimovlar &amp; Rustamovlar oilasi" />
+              </div>
+              <div class="form-group">
+                <label for="invPhone" data-i18n="lbl_phone">Telefon raqami</label>
+                <input type="tel" id="invPhone" placeholder="+998 90 123 45 67" />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="invText" data-i18n="lbl_invite_text">Taklifnoma matni</label>
+              <textarea id="invText" rows="2">Sizni hayotimizning eng go‘zal kuniga taklif qilamiz.</textarea>
+            </div>
+
+            <div class="form-group">
+              <label for="invWish" data-i18n="lbl_wish">Qo‘shimcha tilak / izoh</label>
+              <input type="text" id="invWish" value="Siz bilan bu baxtli kunni baham ko‘rishdan mamnun bo‘lamiz." />
+            </div>
+          </div>
+
+          <!-- Panel 2: 15 Design Templates -->
+          <div id="panelTpl" class="s-panel">
+            <p class="block-label" data-i18n="lbl_choose_tpl">15 ta Eksklyuziv Dizayn Shablonidan birini tanlang:</p>
+            <div id="templateGrid" class="template-grid"></div>
+          </div>
+
+          <!-- Panel 3: Customization & Format -->
+          <div id="panelStyle" class="s-panel">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="invFormat" data-i18n="lbl_format">Taklifnoma formati</label>
+                <select id="invFormat">
+                  <option value="Oddiy qog‘oz taklifnoma">Oddiy qog‘oz taklifnoma</option>
+                  <option value="Premium qog‘oz taklifnoma" selected>Premium qog‘oz taklifnoma</option>
+                  <option value="Akril taklifnoma">Akril taklifnoma</option>
+                  <option value="Online taklifnoma">Online taklifnoma</option>
+                  <option value="Telegram taklifnomasi">Telegram taklifnomasi</option>
+                  <option value="Instagram Story">Instagram Story</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="invFontFamily" data-i18n="lbl_font_family">Shrift turi</label>
+                <select id="invFontFamily">
+                  <option value="'Cormorant Garamond', serif" selected>Cormorant Garamond (Serif)</option>
+                  <option value="'Great Vibes', cursive">Great Vibes (Calligraphy)</option>
+                  <option value="'Plus Jakarta Sans', sans-serif">Plus Jakarta Sans (Modern)</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="invBgColor" data-i18n="lbl_bg_color">Fon rangi</label>
+                <input type="color" id="invBgColor" value="#FAF6F0" />
+              </div>
+              <div class="form-group">
+                <label for="invTextColor" data-i18n="lbl_text_color">Matn rangi</label>
+                <input type="color" id="invTextColor" value="#2C221E" />
+              </div>
+              <div class="form-group">
+                <label for="invFontSize" data-i18n="lbl_font_size">Shrift kattaligi (px)</label>
+                <input type="number" id="invFontSize" min="13" max="24" value="16" />
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="invAlign" data-i18n="lbl_align">Matn joylashuvi</label>
+                <select id="invAlign">
+                  <option value="center" selected>Markaz (Center)</option>
+                  <option value="left">Chap (Left)</option>
+                  <option value="right">O‘ng (Right)</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="invFrame" data-i18n="lbl_frame">Ramka turi</label>
+                <select id="invFrame">
+                  <option value="double-gold" selected>Double Gold Border</option>
+                  <option value="arch-classic">Arch Classic</option>
+                  <option value="minimal-line">Minimal Line</option>
+                  <option value="none">Ramkasiz</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="invDecor" data-i18n="lbl_decor">Gullar va dekoratsiya</label>
+                <select id="invDecor">
+                  <option value="floral-corners" selected>Oq gullar bezagi</option>
+                  <option value="botanical-top">Botanik barglar</option>
+                  <option value="sparkles">Oltin uchqunlar</option>
+                  <option value="none">Dekorsiz</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="invSeal" data-i18n="lbl_seal">Muhr va bezak</label>
+                <select id="invSeal">
+                  <option value="gold-wax" selected>Oltin mum muhr</option>
+                  <option value="rose-wax">Dusty Rose mum muhr</option>
+                  <option value="silk-ribbon">Ipak lenta</option>
+                  <option value="none">Muhrsiz</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="invEnvelope" data-i18n="lbl_envelope">Konvert ko‘rinishi</label>
+                <select id="invEnvelope">
+                  <option value="champagne" selected>Champagne konvert</option>
+                  <option value="dusty-rose">Dusty Rose konvert</option>
+                  <option value="vellum">Shaffof Vellum</option>
+                  <option value="none">Konvertsiz</option>
+                </select>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Live Preview & Export/Share Actions -->
+        <div class="studio-preview-area">
+          <div class="preview-header">
+            <span class="live-badge"><span class="pulse-dot"></span> REAL-TIME PREVIEW</span>
+            <span id="activeFormatBadge" class="format-badge">Premium qog‘oz taklifnoma</span>
+          </div>
+
+          <div id="envelopeStage" class="envelope-stage env-champagne">
+            <div id="invitationCanvas" class="invitation-canvas frame-double-gold">
+              <div id="canvasBgImg" class="canvas-bg-img"></div>
+              <div class="canvas-overlay"></div>
+              <div id="prevDecorTop" class="canvas-decor">❀ ❁ ❀</div>
+
+              <div class="canvas-body">
+                <p id="prevParents" class="inv-parents"></p>
+                <p id="prevText" class="inv-intro">Sizni hayotimizning eng go‘zal kuniga taklif qilamiz.</p>
+                <h3 id="prevCouple" class="inv-couple">MADINA <span class="amp">&amp;</span> JAVOHIR</h3>
+                <div class="inv-divider"></div>
+                <div class="inv-datetime">
+                  <span id="prevDate">20 IYUN 2027</span>
+                  <span id="prevTime">Soat: 18:00</span>
+                </div>
+                <div class="inv-location">
+                  <strong id="prevVenue">Zarafshon Wedding Palace</strong>
+                  <span id="prevAddress">Toshkent sh., Markaziy ko‘cha, 12</span>
+                </div>
+                <p id="prevWish" class="inv-footer-note">Siz bilan bu baxtli kunni baham ko‘rishdan mamnun bo‘lamiz.</p>
+                <p id="prevPhone" class="inv-phone"></p>
+              </div>
+
+              <div id="prevDecorBottom" class="canvas-decor">❀ ❁ ❀</div>
+              <div id="prevSeal" class="canvas-seal seal-gold-wax">M&amp;J</div>
+            </div>
+          </div>
+
+          <div class="studio-actions">
+            <button type="button" class="btn btn-outline btn-sm" id="exportPngBtn"><i class="fa-solid fa-download"></i> PNG</button>
+            <button type="button" class="btn btn-outline btn-sm" id="exportJpgBtn"><i class="fa-solid fa-file-image"></i> JPG</button>
+            <button type="button" class="btn btn-outline btn-sm" id="exportPdfBtn"><i class="fa-solid fa-file-pdf"></i> PDF</button>
+            <button type="button" class="btn btn-outline btn-sm" id="storyModeBtn"><i class="fa-brands fa-instagram"></i> Story (9:16)</button>
+            <button type="button" class="btn btn-outline btn-sm" id="shareTgBtn"><i class="fa-brands fa-telegram"></i> Telegram</button>
+            <button type="button" class="btn btn-outline btn-sm" id="shareWaBtn"><i class="fa-brands fa-whatsapp"></i> WhatsApp</button>
+            <button type="button" class="btn btn-outline btn-sm" id="copyLinkBtn"><i class="fa-solid fa-link"></i> <span data-i18n="btn_share_link">Havola</span></button>
+          </div>
+          <p class="demo-note" data-i18n="link_demo_note">* Eslatma: Doimiy qisqa havolalar backend server ulanganda global saqlanadi; hozirda loyiha parametrli havola sifatida yaratiladi.</p>
+
+          <button type="button" class="btn btn-primary btn-full" id="addCustomToCartBtn">
+            <i class="fa-solid fa-bag-shopping"></i> <span data-i18n="btn_add_custom_order">Yaratilgan taklifnomani buyurtmaga qo‘shish</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= WHY VELORA & ORDER PROCESS ================= -->
+  <section class="features-section reveal">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-script">Excellence in Every Detail</span>
+        <h2 class="section-title" data-i18n="why_title">Nega aynan VELORA INVITE?</h2>
+      </div>
+
+      <div class="features-grid">
+        <div class="feature-card glass-card">
+          <div class="feature-icon"><i class="fa-solid fa-gem"></i></div>
+          <h3 data-i18n="feat_1_t">Premium Materiallar</h3>
+          <p data-i18n="feat_1_d">Italiya dizaynerlik qog‘ozlari, shaffof akril, tabiiy ipak lentalar va qo‘lda quyilgan oltin mum muhrlar.</p>
+        </div>
+        <div class="feature-card glass-card">
+          <div class="feature-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+          <h3 data-i18n="feat_2_t">2026–2027 Eksklyuziv Dizayn</h3>
+          <p data-i18n="feat_2_d">Zamonaviy kalligrafiya, interaktiv online taklifnomalar, Telegram va Instagram uchun maxsus animatsiyalar.</p>
+        </div>
+        <div class="feature-card glass-card">
+          <div class="feature-icon"><i class="fa-solid fa-truck-fast"></i></div>
+          <h3 data-i18n="feat_3_t">Tezkor Yetkazib Berish</h3>
+          <p data-i18n="feat_3_d">Online taklifnomalar 24 soat ichida, qog‘oz va akril kolleksiyalar O‘zbekiston bo‘ylab 2–4 kunda yetkaziladi.</p>
+        </div>
+        <div class="feature-card glass-card">
+          <div class="feature-icon"><i class="fa-solid fa-sliders"></i></div>
+          <h3 data-i18n="feat_4_t">Individual Yondashuv</h3>
+          <p data-i18n="feat_4_d">Har bir juftlik uchun matn, shrift, rang va bezaklarni bepul moslashtirish va namuna ko‘rsatish xizmati.</p>
+        </div>
+      </div>
+
+      <!-- 4-Step Order Process -->
+      <div class="process-bar glass-card">
+        <div class="step-item">
+          <span class="step-num">01</span>
+          <h4 data-i18n="step_1">Dizayn tanlang yoki yarating</h4>
+        </div>
+        <div class="step-item">
+          <span class="step-num">02</span>
+          <h4 data-i18n="step_2">Ma'lumotlarni kiriting</h4>
+        </div>
+        <div class="step-item">
+          <span class="step-num">03</span>
+          <h4 data-i18n="step_3">Maketni tasdiqlang</h4>
+        </div>
+        <div class="step-item">
+          <span class="step-num">04</span>
+          <h4 data-i18n="step_4">Tayyor taklifnomani qabul qiling</h4>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= TESTIMONIALS (DEMO) ================= -->
+  <section class="testimonials-section reveal">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-script">Love Notes</span>
+        <h2 class="section-title" data-i18n="reviews_title">Mijozlarimiz Fikri</h2>
+        <span class="demo-pill" data-i18n="reviews_demo_badge">Namuna (Demo) fikrlar</span>
+      </div>
+
+      <div class="testimonials-grid">
+        <div class="review-card glass-card">
+          <img src="https://images.unsplash.com/photo-1522673607200-164d1b6ce486?auto=format&fit=crop&w=600&q=80" alt="Royal Acrylic" class="review-img" />
+          <div class="stars">★★★★★</div>
+          <p>"Royal Acrylic taklifnomalarini buyurtma qildik. Mehmonlarimiz dizayn va oltin muhrdan hayratda qolishdi!"</p>
+          <strong>— Malika &amp; Sardor (Toshkent)</strong>
+        </div>
+        <div class="review-card glass-card">
+          <img src="https://images.unsplash.com/photo-1515934751635-c81c6bc9a2d8?auto=format&fit=crop&w=600&q=80" alt="Luxury Website" class="review-img" />
+          <div class="stars">★★★★★</div>
+          <p>"Online taklifnoma sayti va Telegram kartochkasi juda nafis chiqdi. RSVP orqali barcha mehmonlar ro‘yxatini oson yig‘dik."</p>
+          <strong>— Nilufar &amp; Bekzod (Samarqand)</strong>
+        </div>
+        <div class="review-card glass-card">
+          <img src="https://images.unsplash.com/photo-1520854221256-17451cc331bf?auto=format&fit=crop&w=600&q=80" alt="Silk Envelope" class="review-img" />
+          <div class="stars">★★★★★</div>
+          <p>"Ipak konvertli va oq gulli dizayn haqiqiy san'at asari. Studiya jamoasiga katta rahmat!"</p>
+          <strong>— Sevara &amp; Jasur (Buxoro)</strong>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= ABOUT, FAQ & INSTAGRAM GALLERY ================= -->
+  <section id="about" class="about-faq-section reveal">
+    <div class="container">
+      <div class="about-grid glass-card">
+        <div class="about-text">
+          <span class="section-script">About Velora Invite</span>
+          <h2 class="section-title" data-i18n="about_title">Biz Haqimizda</h2>
+          <p class="about-lead" data-i18n="about_text">
+            Biz har bir muhim kunni o‘ziga xos va unutilmas qilishga ishonamiz. VELORA INVITE sizning eng go‘zal lahzalaringiz uchun nafis, betakror va zamonaviy taklifnomalar yaratadi.
+          </p>
+          <div class="about-stats">
+            <div><strong>2 500+</strong><span data-i18n="stat_couples">Baxtli juftliklar</span></div>
+            <div><strong>30+</strong><span data-i18n="stat_designs">Eksklyuziv kolleksiyalar</span></div>
+            <div><strong>100%</strong><span data-i18n="stat_quality">Premium sifat</span></div>
+          </div>
+        </div>
+        <div class="about-visual">
+          <img src="https://images.unsplash.com/photo-1529636798458-92182e662485?auto=format&fit=crop&w=900&q=80" alt="Velora Studio Craft" />
+        </div>
+      </div>
+
+      <!-- FAQ Accordion -->
+      <div class="faq-wrapper">
+        <h3 class="sub-heading" data-i18n="faq_title">Ko‘p So‘raladigan Savollar (FAQ)</h3>
+        <div class="faq-list" id="faqList">
+          <div class="faq-item glass-card">
+            <button type="button" class="faq-q"><span data-i18n="faq_1_q">Qog‘oz va akril taklifnomalar necha kunda tayyor bo‘ladi?</span><i class="fa-solid fa-plus"></i></button>
+            <div class="faq-a"><p data-i18n="faq_1_a">Dizayn tasdiqlangandan so‘ng 2 dan 4 ish kunigacha tayyorlanadi va kuryer orqali yetkazib beriladi.</p></div>
+          </div>
+          <div class="faq-item glass-card">
+            <button type="button" class="faq-q"><span data-i18n="faq_2_q">Online, Telegram va Instagram taklifnomalar qanday ishlaydi?</span><i class="fa-solid fa-plus"></i></button>
+            <div class="faq-a"><p data-i18n="faq_2_a">Sizga maxsus shaxsiy havola, yuqori sifatli animatsion video (MP4) va rasm formatlari taqdim etiladi. Ularni bir tugma bilan barcha mehmonlarga yuborishingiz mumkin.</p></div>
+          </div>
+          <div class="faq-item glass-card">
+            <button type="button" class="faq-q"><span data-i18n="faq_3_q">Minimal buyurtma soni nechta?</span><i class="fa-solid fa-plus"></i></button>
+            <div class="faq-a"><p data-i18n="faq_3_a">Qog‘oz va akril taklifnomalar uchun minimal buyurtma 20 dona. Online, Telegram va Instagram taklifnomalar esa 1 dona to‘plam sifatida tayyorlanadi.</p></div>
+          </div>
+          <div class="faq-item glass-card">
+            <button type="button" class="faq-q"><span data-i18n="faq_4_q">Yetkazib berish xizmati mavjudmi?</span><i class="fa-solid fa-plus"></i></button>
+            <div class="faq-a"><p data-i18n="faq_4_a">Ha, Toshkent shahri bo‘ylab kuryer orqali, O‘zbekistonning barcha viloyatlariga esa BTS / Fargo pochta xizmatlari orqali yetkazib beramiz.</p></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Instagram Gallery Strip -->
+      <div class="insta-strip">
+        <div class="insta-header">
+          <span><i class="fa-brands fa-instagram"></i> @velorainvite.uz</span>
+          <a href="https://instagram.com" target="_blank" rel="noopener" data-i18n="follow_insta">Instagramda kuzating →</a>
+        </div>
+        <div class="insta-grid">
+          <img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=400&q=80" alt="Insta 1" />
+          <img src="https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?auto=format&fit=crop&w=400&q=80" alt="Insta 2" />
+          <img src="https://images.unsplash.com/photo-1523438885200-e635ba2c371e?auto=format&fit=crop&w=400&q=80" alt="Insta 3" />
+          <img src="https://images.unsplash.com/photo-1507504031003-b417219a0fde?auto=format&fit=crop&w=400&q=80" alt="Insta 4" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CONTACT & NEWSLETTER ================= -->
+  <section id="contact" class="contact-section reveal">
+    <div class="container">
+      <div class="contact-grid glass-card">
+        <div class="contact-info">
+          <span class="section-script">Get in Touch</span>
+          <h2 class="section-title" data-i18n="contact_title">Biz Bilan Bog‘laning</h2>
+          <p data-i18n="contact_desc">Savollaringiz bormi? Dizaynerlarimiz sizga eng nafis taklifnomani tanlashda yordam berishadi.</p>
+          <ul class="contact-list">
+            <li><i class="fa-solid fa-phone"></i> +998 (90) 123-45-67</li>
+            <li><i class="fa-brands fa-telegram"></i> @velorainvite_studio</li>
+            <li><i class="fa-brands fa-instagram"></i> @velorainvite.uz</li>
+            <li><i class="fa-solid fa-location-dot"></i> Toshkent sh., Yunusobod tumani, Luxury Plaza</li>
+            <li><i class="fa-regular fa-clock"></i> Har kuni: 09:00 – 21:00</li>
+          </ul>
+          <div class="social-cta">
+            <a href="https://t.me/velorainvite_studio" target="_blank" rel="noopener" class="btn btn-primary"><i class="fa-brands fa-telegram"></i> Telegram orqali yozish</a>
+            <a href="https://instagram.com" target="_blank" rel="noopener" class="btn btn-outline"><i class="fa-brands fa-instagram"></i> Instagram</a>
+          </div>
+        </div>
+
+        <div class="newsletter-box">
+          <h3 data-i18n="news_title">2027 Yangi Kolleksiya &amp; Chegirmalar</h3>
+          <p data-i18n="news_desc">Yangi shablonlar va maxsus takliflardan birinchi bo‘lib xabardor bo‘ling.</p>
+          <form id="newsletterForm" class="newsletter-form">
+            <input type="email" id="newsEmail" required placeholder="Email manzilingiz..." />
+            <button type="submit" class="btn btn-primary" data-i18n="btn_subscribe">Obuna bo‘lish</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#home" class="logo">
+          <span class="logo-main">VELORA</span>
+          <span class="logo-sub">INVITE</span>
+        </a>
+        <p class="footer-slogan">"Your special moments deserve a beautiful invitation."</p>
+        <p class="footer-about" data-i18n="footer_desc">Premium Wedding &amp; Event Invitation Studio 2026–2027. Qog‘oz, akril, online, Telegram va Instagram taklifnomalar.</p>
+      </div>
+
+      <div class="footer-col">
+        <h4 data-i18n="footer_nav">Navigatsiya</h4>
+        <a href="#home" data-i18n="nav_home">Bosh sahifa</a>
+        <a href="#catalog" data-i18n="nav_all">Taklifnomalar</a>
+        <a href="#studio" data-i18n="nav_create">Taklifnoma yaratish</a>
+        <a href="#about" data-i18n="nav_about">Biz haqimizda</a>
+      </div>
+
+      <div class="footer-col">
+        <h4 data-i18n="footer_cats">Kolleksiyalar</h4>
+        <a href="#catalog" data-filter-link="paper" data-i18n="nav_paper">Qog‘oz taklifnomalar</a>
+        <a href="#catalog" data-filter-link="online" data-i18n="nav_online">Online taklifnomalar</a>
+        <a href="#catalog" data-filter-link="telegram" data-i18n="nav_telegram">Telegram taklifnomalar</a>
+        <a href="#catalog" data-filter-link="instagram" data-i18n="nav_instagram">Instagram taklifnomalar</a>
+      </div>
+
+      <div class="footer-col">
+        <h4 data-i18n="footer_contact">Aloqa &amp; Ish vaqti</h4>
+        <p><i class="fa-solid fa-phone"></i> +998 90 123 45 67</p>
+        <p><i class="fa-brands fa-telegram"></i> @velorainvite_studio</p>
+        <p><i class="fa-brands fa-instagram"></i> @velorainvite.uz</p>
+        <p><i class="fa-regular fa-clock"></i> 09:00 – 21:00 (Har kuni)</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026–2027 VELORA INVITE. Barcha huquqlar himoyalangan.</p>
+    </div>
+  </footer>
+
+  <!-- ================= PRODUCT DETAIL MODAL ================= -->
+  <div id="productModal" class="modal" aria-hidden="true">
+    <div class="modal-backdrop" data-close-modal="productModal"></div>
+    <div class="modal-dialog modal-lg glass-card">
+      <button type="button" class="modal-close" data-close-modal="productModal"><i class="fa-solid fa-xmark"></i></button>
+      <div class="product-modal-body" id="productModalBody"></div>
+    </div>
+  </div>
+
+  <!-- ================= CART & CHECKOUT MODAL ================= -->
+  <div id="cartModal" class="modal" aria-hidden="true">
+    <div class="modal-backdrop" data-close-modal="cartModal"></div>
+    <div class="modal-dialog modal-lg glass-card">
+      <button type="button" class="modal-close" data-close-modal="cartModal"><i class="fa-solid fa-xmark"></i></button>
+      <h3 class="modal-title" data-i18n="cart_title">Savatcha va Buyurtma Rasmiylashtirish</h3>
+      <div class="cart-layout">
+        <div class="cart-items-col">
+          <div id="cartItemsContainer"></div>
+          <div class="cart-summary">
+            <span data-i18n="total_price">Umumiy narx:</span>
+            <strong id="cartTotalPrice">0 so‘m</strong>
+          </div>
+        </div>
+
+        <form id="checkoutForm" class="checkout-form">
+          <h4 data-i18n="order_form_title">Buyurtma ma'lumotlari</h4>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="ordName" data-i18n="ord_name">Ismingiz *</label>
+              <input type="text" id="ordName" required placeholder="Ism familiya" />
+            </div>
+            <div class="form-group">
+              <label for="ordPhone" data-i18n="ord_phone">Telefon raqamingiz *</label>
+              <input type="tel" id="ordPhone" required placeholder="+998 90 000 00 00" />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="ordBride" data-i18n="lbl_bride">Kelin ismi *</label>
+              <input type="text" id="ordBride" required />
+            </div>
+            <div class="form-group">
+              <label for="ordGroom" data-i18n="lbl_groom">Kuyov ismi *</label>
+              <input type="text" id="ordGroom" required />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="ordDate" data-i18n="lbl_date">To‘y sanasi *</label>
+              <input type="date" id="ordDate" required />
+            </div>
+            <div class="form-group">
+              <label for="ordVenue" data-i18n="lbl_venue">To‘y manzili / Restoran *</label>
+              <input type="text" id="ordVenue" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="ordDelivery" data-i18n="ord_delivery">Yetkazib berish manzili *</label>
+            <input type="text" id="ordDelivery" required placeholder="Shahar, tuman, ko‘cha..." />
+          </div>
+          <div class="form-group">
+            <label for="ordNote" data-i18n="ord_note">Qo‘shimcha izoh</label>
+            <textarea id="ordNote" rows="2" placeholder="Rang, muhr yoki matn bo‘yicha istaklar..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full" data-i18n="btn_submit_order">Buyurtmani tasdiqlash</button>
+          <p class="demo-note" data-i18n="tg_backend_note">* Xavfsizlik uchun buyurtmalar server API orqali Telegram botga uzatiladi (Demo rejimda lokal saqlanadi).</p>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= FAVORITES MODAL ================= -->
+  <div id="favModal" class="modal" aria-hidden="true">
+    <div class="modal-backdrop" data-close-modal="favModal"></div>
+    <div class="modal-dialog glass-card">
+      <button type="button" class="modal-close" data-close-modal="favModal"><i class="fa-solid fa-xmark"></i></button>
+      <h3 class="modal-title" data-i18n="fav_title">Sevimli Taklifnomalar</h3>
+      <div id="favItemsContainer" class="fav-list"></div>
+    </div>
+  </div>
+
+  <!-- ================= MY ORDERS MODAL ================= -->
+  <div id="ordersModal" class="modal" aria-hidden="true">
+    <div class="modal-backdrop" data-close-modal="ordersModal"></div>
+    <div class="modal-dialog glass-card">
+      <button type="button" class="modal-close" data-close-modal="ordersModal"><i class="fa-solid fa-xmark"></i></button>
+      <h3 class="modal-title" data-i18n="orders_title">Mening Buyurtmalarim</h3>
+      <div id="ordersListContainer" class="orders-list"></div>
+    </div>
+  </div>
+
+  <!-- ================= ORDER SUCCESS MODAL ================= -->
+  <div id="successModal" class="modal" aria-hidden="true">
+    <div class="modal-backdrop" data-close-modal="successModal"></div>
+    <div class="modal-dialog modal-sm glass-card text-center">
+      <button type="button" class="modal-close" data-close-modal="successModal"><i class="fa-solid fa-xmark"></i></button>
+      <div class="success-icon"><i class="fa-solid fa-circle-check"></i></div>
+      <h3 data-i18n="success_title">Buyurtmangiz qabul qilindi!</h3>
+      <p id="successDetails"></p>
+      <a id="sendOrderTgLink" href="#" target="_blank" rel="noopener" class="btn btn-primary btn-full">
+        <i class="fa-brands fa-telegram"></i> <span data-i18n="btn_send_tg_direct">Menejerga Telegramda yuborish</span>
+      </a>
+    </div>
+  </div>
+
+  <script src="./index.js"></script>
+</body>
+</html>
